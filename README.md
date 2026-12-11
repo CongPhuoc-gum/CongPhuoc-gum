@@ -9,7 +9,7 @@
 
 ## 👋 Xin chào, mình là Phước
 
-Mình là **Full-Stack Developer** và sinh viên Công nghệ thông tin tại **UTE Đà Nẵng**. Mình xây dựng những hệ thống web phục vụ công việc hằng ngày: nền tảng quản lý thực tập cho Khoa, cùng hệ thống bán hàng, kho và thu ngân (POS) cho doanh nghiệp **Bà Lan** tại Đà Nẵng.
+Mình là **Fresher Full-Stack Developer** chuyên ngành Công nghệ thông tin tại **UTE Đà Nẵng**. Mình xây dựng những hệ thống web phục vụ công việc hằng ngày: nền tảng quản lý thực tập cho Khoa, cùng hệ thống bán hàng, kho và thu ngân (POS) cho doanh nghiệp **Bà Lan** tại Đà Nẵng.
 
 Điểm mạnh của mình không chỉ là viết code, mà là hiểu **quy trình thật phía sau hệ thống** — ai dùng, ai duyệt, và cuối cùng cần báo cáo gì.
 
@@ -17,7 +17,7 @@ Mình là **Full-Stack Developer** và sinh viên Công nghệ thông tin tại 
 - 🌱 **Đang tìm hiểu sâu:** Clean Architecture, triển khai bằng Docker, React 19 + Tailwind CSS 4
 - 💬 **Cứ hỏi mình về:** ASP.NET Core, React/TypeScript, Laravel, thiết kế cơ sở dữ liệu, hệ thống phân quyền theo vai trò
 - 📫 **Liên hệ:** phancongphuoc241204@gmail.com
-- 📍 Đà Nẵng, Việt Nam — sẵn sàng trao đổi về thực tập và dự án freelance
+- 📍 Đà Nẵng, Việt Nam — đang tìm kiếm cơ hội **Fresher Full-Stack Developer** và sẵn sàng nhận dự án freelance
 
 ---
 
@@ -103,7 +103,7 @@ Mình bắt đầu từ quy trình nghiệp vụ, không bắt đầu từ frame
 
 ## Hi, I'm Phước
 
-I'm a **Full-Stack Developer** and IT student at the **University of Technology and Education, Da Nang (UTE)**. I build practical web systems used every day: an internship management platform for my faculty, and sales, inventory and POS systems for a local business in Da Nang.
+I'm a **Fresher Full-Stack Developer** in Information Technology at the **University of Technology and Education, Da Nang (UTE)**. I build practical web systems used every day: an internship management platform for my faculty, and sales, inventory and POS systems for a local business in Da Nang.
 
 ### Selected work
 
@@ -116,6 +116,6 @@ Internal management systems & dashboards · E-commerce and POS for shops · Mode
 
 **Stack:** ASP.NET Core / C# · React · TypeScript · Laravel / PHP · PostgreSQL · MySQL · Redis · Docker · Vercel
 
-📍 Da Nang, Vietnam · 📫 phancongphuoc241204@gmail.com · Open to internships and freelance web projects.
+📍 Da Nang, Vietnam · 📫 phancongphuoc241204@gmail.com · Open to Fresher Full-Stack Developer roles and freelance web projects.
 
 </details>
