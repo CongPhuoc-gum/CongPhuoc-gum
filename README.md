@@ -9,7 +9,7 @@
 
 ## 👋 Xin chào, mình là Phước
 
-Mình là **Fresher Full-Stack Developer** chuyên ngành Công nghệ thông tin tại **UTE Đà Nẵng**. Mình xây dựng những hệ thống web phục vụ công việc hằng ngày: nền tảng quản lý thực tập cho Khoa, cùng hệ thống bán hàng, kho và thu ngân (POS) cho doanh nghiệp **Bà Lan** tại Đà Nẵng.
+Mình là **Fresher Full-Stack Developer** chuyên ngành Công nghệ thông tin tại **UTE Đà Nẵng**. Mình xây dựng những hệ thống web phục vụ công việc hằng ngày: nền tảng quản lý thực tập cho Khoa, và tham gia phát triển website giới thiệu sản phẩm cho một cửa hàng F&B tại Đà Nẵng (**Bà Lan**).
 
 Điểm mạnh của mình không chỉ là viết code, mà là hiểu **quy trình thật phía sau hệ thống** — ai dùng, ai duyệt, và cuối cùng cần báo cáo gì.
 
@@ -31,22 +31,19 @@ Nền tảng quản lý toàn bộ quy trình thực tập: tạo đợt thực 
 - ✅ **Chất lượng:** 215 unit test đạt hết (xUnit), 1 lệnh Docker chạy toàn bộ hệ thống ở máy cá nhân
 - 🔗 **Demo trực tuyến:** https://ojt-ute.vercel.app
 
-### 🍞 Bà Lan Đà Nẵng — Bán hàng, POS & Kho cho doanh nghiệp *(dự án khách hàng)*
+### 🍞 Bà Lan Đà Nẵng — Website giới thiệu sản phẩm *(dự án cửa hàng, đang phát triển)*
 
-Hệ thống xây dựng trọn gói cho thương hiệu **Bà Lan** tại Đà Nẵng. Mã nguồn thuộc dự án khách hàng nên giữ **private**, dưới đây là tóm tắt để tham khảo — cần xem demo cụ thể cứ liên hệ mình trực tiếp:
+Mình tham gia phát triển website giới thiệu và bán sản phẩm cho cửa hàng **Bà Lan** tại Đà Nẵng. Mã nguồn thuộc dự án cửa hàng nên giữ **private** — cần xem demo cụ thể cứ liên hệ mình trực tiếp.
 
-- 🎁 **Website Tết 2027** — showroom bán hàng & đặt hàng mùa Tết, kèm trang quản trị (admin) và **module thu ngân (POS)** bán trực tiếp tại quầy mùa cao điểm (TypeScript)
-- 📦 **Sổ kho điện tử đa chi nhánh** — nhập/xuất/tồn kho nhiều chi nhánh, giao diện PWA dùng như app trên điện thoại, kèm API đồng bộ (C#/.NET)
-- 🥖 **Website tiệm bánh mì Bà Lan** — website giới thiệu & bán sản phẩm của tiệm (Laravel/Blade)
-
-> Một luồng dữ liệu liền mạch: khách đặt trên web → admin tiếp nhận & xử lý đơn → thu ngân bán tại quầy → kho cập nhật tồn theo chi nhánh.
+- 🎁 **Website bán hàng mùa Tết** — tập trung phần giao diện phía khách hàng: hiển thị sản phẩm, thông tin cửa hàng (TypeScript)
+- 🥖 **Website tiệm bánh mì Bà Lan** — giới thiệu sản phẩm của tiệm (Laravel/Blade)
 
 ---
 
 ## 💼 Mình làm được gì cho bạn?
 
 - **Hệ thống quản lý nội bộ** — dashboard quản trị, quản lý người dùng & phân quyền, quy trình duyệt nhiều cấp, chấm điểm, thông báo email, nhật ký thao tác (audit log), xuất báo cáo CSV/Excel
-- **Bán hàng & POS** — danh mục sản phẩm, đặt hàng online, quản lý đơn, module thu ngân, quản lý kho nhiều chi nhánh
+- **Website bán hàng cơ bản** — hiển thị danh mục/sản phẩm, trang giới thiệu cửa hàng, tiếp nhận đặt hàng liên hệ
 - **Giao diện hiện đại** — React + TypeScript + Vite, Tailwind CSS / Ant Design, responsive và dễ dùng với nhân viên văn phòng, chủ cửa hàng
 - **Triển khai & bàn giao** — đóng gói Docker, deploy Vercel + PostgreSQL đám mây, kèm dữ liệu mẫu chạy thử ngay và tài liệu hướng dẫn rõ ràng
 
@@ -103,16 +100,16 @@ Mình bắt đầu từ quy trình nghiệp vụ, không bắt đầu từ frame
 
 ## Hi, I'm Phước
 
-I'm a **Fresher Full-Stack Developer** in Information Technology at the **University of Technology and Education, Da Nang (UTE)**. I build practical web systems used every day: an internship management platform for my faculty, and sales, inventory and POS systems for a local business in Da Nang.
+I'm a **Fresher Full-Stack Developer** in Information Technology at the **University of Technology and Education, Da Nang (UTE)**. I build practical web systems used every day: an internship management platform for my faculty, and I contributed to a product website for a local food business in Da Nang.
 
 ### Selected work
 
 - **[QuanLyThucTapKhoaCNTT](https://github.com/CongPhuoc-gum/QuanLyThucTapKhoaCNTT)** — internship management for the Faculty of IT: 5 roles (Student, HR, Mentor, Lecturer, Admin), applications, approvals, weekly reports and rubric scoring. ASP.NET Core 8 Clean Architecture · PostgreSQL · Redis · JWT · React/TypeScript · Docker — 215 unit tests passing, live at [ojt-ute.vercel.app](https://ojt-ute.vercel.app).
-- **Ba Lan Da Nang (client project, private source)** — Tet 2027 storefront with admin & cashier POS, a multi-branch inventory PWA with sync API, and the bakery's website (TypeScript · C#/.NET · Laravel). Demo available on request.
+- **Ba Lan Da Nang (local business project, private source)** — a product showcase and sales website for a food shop, focused on the customer-facing side (product listings, shop information), including a Tet-season version under development (TypeScript · Laravel). Demo available on request.
 
 ### What I can build for you
 
-Internal management systems & dashboards · E-commerce and POS for shops · Modern React/TypeScript frontends · Docker deployment with demo data and clear handoff documentation.
+Internal management systems & dashboards · Product and sales websites for shops · Modern React/TypeScript frontends · Docker deployment with demo data and clear handoff documentation.
 
 **Stack:** ASP.NET Core / C# · React · TypeScript · Laravel / PHP · PostgreSQL · MySQL · Redis · Docker · Vercel
 
