@@ -17,6 +17,7 @@ Mình là **Fresher Full-Stack Developer** chuyên ngành Công nghệ thông ti
 - 🌱 **Đang tìm hiểu sâu:** Clean Architecture, triển khai bằng Docker, React 19 + Tailwind CSS 4
 - 💬 **Cứ hỏi mình về:** ASP.NET Core, React/TypeScript, Laravel, thiết kế cơ sở dữ liệu, hệ thống phân quyền theo vai trò
 - 📫 **Liên hệ:** phancongphuoc241204@gmail.com
+- 🌐 **Portfolio:** https://congphuoc-gum.github.io/portfolio/
 - 📍 Đà Nẵng, Việt Nam — đang tìm kiếm cơ hội **Fresher Full-Stack Developer** và sẵn sàng nhận dự án freelance
 
 ---
